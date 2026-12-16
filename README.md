@@ -1,10 +1,5 @@
-### Nazar
+### Hey, I'm Nazar
 
-**Role:** Senior software engineer  
-**Location:** Ottawa  
-**Method:** touch computer in right places  
-**Results:** stuff gets done
+Senior software engineer in Ottawa. By day I write code for a living. By night I write more code, for fun, which says a lot about me.
 
-**Side quests**
-- **Opora**: software for bin rental companies. Turns out dumpsters have a lot of logistics.
-- **BOQO**: long video in, short clips out. For people who won't watch your podcast but will watch 40 seconds of it.
+Right now that's **Opora**, software that runs bin rental companies (dumpsters have a surprising amount of logistics), and **BOQO**, which turns long videos into short clips people actually watch.
