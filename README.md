@@ -1,4 +1,7 @@
-- 👋 Hi, I’m Nazar I am full stack dev from Ottawa, Canada
-- 👀 I’m interested in web development and cloud technologies
-- 🌱 I’m currently into Svelte, React, TypeScript, C#. 
-- 📫 How to reach me: **email**: nazar.pasika1@gmail.com
+### Nazar
+
+Senior software engineer in Ottawa. I touch computer in the right places and stuff gets done.
+
+**Building**
+- **Opora**: software that runs a bin rental company. Bookings, dispatch, drivers, invoices. Yes, dumpsters.
+- **BOQO**: drop in a long video, get short clips back. Picked, captioned, ready to post.
