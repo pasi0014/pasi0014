@@ -1,7 +1,10 @@
 ### Nazar
 
-Senior software engineer in Ottawa. I touch computer in the right places and stuff gets done.
+**Role:** Senior software engineer  
+**Location:** Ottawa  
+**Method:** touch computer in right places  
+**Results:** stuff gets done
 
-**Building**
-- **Opora**: software that runs a bin rental company. Bookings, dispatch, drivers, invoices. Yes, dumpsters.
-- **BOQO**: drop in a long video, get short clips back. Picked, captioned, ready to post.
+**Side quests**
+- **Opora**: software for bin rental companies. Turns out dumpsters have a lot of logistics.
+- **BOQO**: long video in, short clips out. For people who won't watch your podcast but will watch 40 seconds of it.
